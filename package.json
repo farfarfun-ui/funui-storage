@@ -47,7 +47,7 @@
     "build": "tsup",
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
+    "test": "vitest run -c test/vitest.config.ts",
     "prepack": "pnpm run build"
   },
   "peerDependencies": {
