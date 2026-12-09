@@ -1,6 +1,6 @@
 {
   "name": "@farfarfun-ui/storage",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "private": false,
   "type": "module",
   "description": "Responsive local storage for Vue 3 (MIT fork/successor of responsive-storage 2.2.0)",
