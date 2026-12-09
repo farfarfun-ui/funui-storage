@@ -13,11 +13,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/farfarfun-ui/storage.git"
+    "url": "git+https://github.com/farfarfun-ui/funui-storage.git"
   },
-  "homepage": "https://github.com/farfarfun-ui/storage#readme",
+  "homepage": "https://github.com/farfarfun-ui/funui-storage#readme",
   "bugs": {
-    "url": "https://github.com/farfarfun-ui/storage/issues"
+    "url": "https://github.com/farfarfun-ui/funui-storage/issues"
   },
   "publishConfig": {
     "registry": "https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/",
