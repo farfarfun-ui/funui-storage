@@ -1,0 +1,67 @@
+{
+  "name": "@farfarfun-ui/storage",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Responsive local storage for Vue 3 (MIT fork/successor of responsive-storage 2.2.0)",
+  "keywords": [
+    "farfarfun-ui",
+    "vue3",
+    "storage",
+    "responsive-storage"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farfarfun-ui/storage.git"
+  },
+  "homepage": "https://github.com/farfarfun-ui/storage#readme",
+  "bugs": {
+    "url": "https://github.com/farfarfun-ui/storage/issues"
+  },
+  "publishConfig": {
+    "registry": "https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/",
+    "access": "restricted"
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=12"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepack": "pnpm run build"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "jsdom": "^26.0.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4",
+    "vue": "^3.5.13"
+  },
+  "funbuild": {
+    "latest-packages": []
+  }
+}
